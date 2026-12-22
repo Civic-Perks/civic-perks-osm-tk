@@ -4,7 +4,7 @@
   "iso": "TK",
   "name": "Tokelau"
  },
- "at": "2026-12-07T18:55:18Z",
+ "at": "2026-12-22T04:04:55Z",
  "source": "OpenStreetMap, Geofabrik extract",
  "license": "ODbL-1.0",
  "attribution": "\u00a9 OpenStreetMap contributors",
@@ -13,15 +13,17 @@
   {
    "file": "places/part-0001.json",
    "count": 321,
-   "bytes": 21976,
+   "bytes": 21977,
    "south": -13.8275,
    "north": -8.5291
   }
  ],
- "bytes": 21976,
+ "bytes": 21977,
  "maxBytesPerPart": 900000,
  "row": "[id, lat, lon, name, kind]",
  "cities": {
+  "row": "[id, lat, lon, name, kind]",
+  "kinds": "city, town, village, hamlet, isolated_dwelling, locality, farm, allotments, borough, suburb, quarter, neighbourhood, city_block, plot",
   "count": 22,
   "parts": [
    {
@@ -32,9 +34,16 @@
     "north": -8.5334
    }
   ],
-  "bytes": 1725,
-  "row": "[id, lat, lon, name, kind]",
-  "kinds": "city, town, village, hamlet, isolated_dwelling, locality, farm, allotments, borough, suburb, quarter, neighbourhood, city_block, plot"
+  "bytes": 1725
+ },
+ "transport": {
+  "schema": "civic-perks.osm-transport/country/1",
+  "at": "2026-12-22T04:04:55Z",
+  "count": 5,
+  "routes": 0,
+  "parts": 1,
+  "routeParts": 0,
+  "index": "transport/index.json"
  },
  "repository": "civic-perks-osm-tk",
  "repositoryOf": 1,
