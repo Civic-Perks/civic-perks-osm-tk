@@ -4,7 +4,7 @@
   "iso": "TK",
   "name": "Tokelau"
  },
- "at": "2026-12-22T04:04:55Z",
+ "at": "2026-12-27T18:46:05Z",
  "source": "OpenStreetMap, Geofabrik extract",
  "license": "ODbL-1.0",
  "attribution": "\u00a9 OpenStreetMap contributors",
@@ -13,12 +13,12 @@
   {
    "file": "places/part-0001.json",
    "count": 321,
-   "bytes": 21977,
+   "bytes": 21974,
    "south": -13.8275,
    "north": -8.5291
   }
  ],
- "bytes": 21977,
+ "bytes": 21974,
  "maxBytesPerPart": 900000,
  "row": "[id, lat, lon, name, kind]",
  "cities": {
@@ -38,7 +38,7 @@
  },
  "transport": {
   "schema": "civic-perks.osm-transport/country/1",
-  "at": "2026-12-22T04:04:55Z",
+  "at": "2026-12-27T18:46:05Z",
   "count": 5,
   "routes": 0,
   "parts": 1,
